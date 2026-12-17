@@ -1,7 +1,24 @@
 {
   "name": "simplemotion24",
   "version": "0.9.0-dev.2",
-  "description": "Local reference-driven creative production skills and media runtime",
+  "description": "User-assisted motion direction for Codex and Claude Code. Plan shot timelines from references, approve creative direction, and export videos, GIFs, and stills.",
+  "keywords": [
+    "motion-design",
+    "creative-direction",
+    "video-production",
+    "storyboard",
+    "shot-planning",
+    "timeline",
+    "agent-skills",
+    "codex",
+    "claude-code",
+    "animation"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tarundidcodingstuff/simplemotion24.git"
+  },
+  "homepage": "https://github.com/tarundidcodingstuff/simplemotion24#readme",
   "license": "MIT",
   "type": "module",
   "engines": {
