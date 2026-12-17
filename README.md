@@ -74,14 +74,6 @@ Give feedback in plain language. For example, “Start the reveal at one second,
 
 ```text
 Make an 8-second product film for this ceramic desk lamp.
-Use references/look.png for its warm paper palette and soft side lighting.
-Use references/lamp.png for the exact lamp shape and materials.
-
-Propose a three-shot timeline I can edit. Show the start and end time,
-framing, camera movement, lighting, and transition for each shot.
-Keep the final title exactly “Light at rest”.
-Deliver a silent 1920 × 1080 MP4 at 24 fps and a separate PNG still.
-Wait for my approval before rendering.
 ```
 
 ## Outputs
