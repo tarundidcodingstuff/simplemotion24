@@ -76,10 +76,6 @@ Give feedback in plain language. For example, “Start the reveal at one second,
 Make an 8-second product film for this ceramic desk lamp.
 ```
 
-## Outputs
-
-Finished media goes to `exports/<job-id>/v001/`. Later deliveries get their own revision. Ask for a media ZIP or choose the assets and source files to include in an editable ZIP. The delivery receipt records technical checks. Review the rendered result for style, timing, and the details that matter to your brief.
-
 ## Build from source
 
 ```sh
