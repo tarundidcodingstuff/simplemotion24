@@ -1,6 +1,6 @@
 {
   "name": "simplemotion24",
-  "version": "0.9.0-dev.2",
+  "version": "0.9.0-dev.3",
   "description": "User-assisted motion direction for Codex and Claude Code. Plan shot timelines from references, approve creative direction, and export videos, GIFs, and stills.",
   "keywords": [
     "motion-design",

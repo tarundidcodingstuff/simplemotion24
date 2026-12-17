@@ -16,7 +16,7 @@ You set the style, the story, and the delivery requirements. Review the proposed
 
 ## Quick start
 
-Install Node.js 22.12 or newer. Open a terminal in the folder where you want to create your media. The current public build is [`0.9.0-dev.2`](https://www.npmjs.com/package/simplemotion24/v/0.9.0-dev.2) on npm’s `preview` tag.
+Install Node.js 22.12 or newer. Open a terminal in the folder where you want to create your media. The current public preview is on the [`preview` tag on npm](https://www.npmjs.com/package/simplemotion24?activeTab=versions).
 
 ### Codex
 
