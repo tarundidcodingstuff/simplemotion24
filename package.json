@@ -1,0 +1,35 @@
+{
+  "name": "simplemotion24",
+  "version": "0.9.0-dev.2",
+  "description": "Local reference-driven creative production skills and media runtime",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "bin": {
+    "simplemotion24": "./dist/cli.js"
+  },
+  "files": [
+    "dist/",
+    "skills/",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "@zip.js/zip.js": "2.27.0",
+    "sharp": "0.35.6",
+    "zod": "4.6.7"
+  },
+  "optionalDependencies": {
+    "playwright": "1.66.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "typescript": "6.0.3"
+  }
+}

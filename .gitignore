@@ -1,0 +1,16 @@
+/dist/
+/node_modules/
+/.devtools/
+/.simplemotion24/
+/exports/
+/references/
+/assets/
+/artifacts/
+/.agents/skills/simplemotion24*/
+/.claude/skills/simplemotion24*/
+*.tgz
+!/simplemotion24-0.9.0-dev.2.tgz
+*.log
+.env
+.env.*
+.DS_Store

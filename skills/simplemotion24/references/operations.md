@@ -1,0 +1,7 @@
+# Existing jobs and delivery operations
+
+- `job list` and `job status ID` show saved state. To change the brief use `job revise ID brief.json` and draft a new direction. Secure explicit approval again for material creative changes. A repair within the agreement can use the current approval.
+- `job cancel ID` requests cancellation. `job resume ID` validates inputs and reuses verified frames. Add `--proof` to resume or inspect a proof. Use `job crop ID REF LEFT TOP WIDTH HEIGHT` for reference details.
+- `job verify ID v001` checks a delivered revision. `job bundle ID v001` writes a media ZIP. `job bundle ID v001 --editable share.json` takes `{"shareable":true,"files":["scene.mjs"]}` listing every verified source path and dependency the user approved for sharing. Review source contents and their licenses first.
+- `job usage ID` reports measured performance and usage coverage. When the host exposes token data, `job usage ID measurement.json` accepts its observed fields. Set `coverage` to `job-specific`, `session-only`, `partial` or `unavailable`. Name the `source` and include only provided counts for `input`, `cachedInput`, `output` and `reasoning`. Preserve the source's definitions. If a requested cap cannot be measured, agree on bounded work and check in before additional attempts.
+- Add `--detail` when you need expanded return values. Full technical evidence stays in the candidate checks and delivery receipt.
